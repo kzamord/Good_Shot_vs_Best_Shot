@@ -101,4 +101,6 @@ def risk_pipeline():
 
 
 def predict_risk(model, X):
+    if len(X) == 0:                     # frame without tracked teammates (tracking gap)
+        return np.empty(0)
     return model.predict_proba(X[RISK_FEATURES].astype(float).fillna(X[RISK_FEATURES].median()).to_numpy())[:, 1]

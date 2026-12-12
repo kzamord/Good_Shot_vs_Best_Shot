@@ -50,6 +50,8 @@ def option_timeline(shot, chance, sign, skill, bundle, foul, risk_model, continu
     fr = _frames(shot.gameId, start, end)
     frames = list(range(start, end + 1, step))
     hdl = handler_timeline(chance.name, frames).dropna()
+    if hdl.empty:                       # very short chance (e.g. a putback) with no possession event: the shooter has the ball
+        hdl = pd.Series(float(shot.shooterId), index=frames)
     pseudo = pd.DataFrame({"id": [f"f{f}" for f in hdl.index], "gameId": shot.gameId, "startFrame": hdl.index,
                            "period": shot.period, "offTeamId": shot.offTeamId, "defTeamId": shot.defTeamId,
                            "shooterId": hdl.values.astype(int)})
