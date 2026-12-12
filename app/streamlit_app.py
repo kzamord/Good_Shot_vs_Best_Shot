@@ -188,7 +188,7 @@ def momentum(fl, info):
                                  showgrid=False, zeroline=False, range=[0, end], fixedrange=True),
                       yaxis=dict(title=None, showgrid=False, zeroline=True, zerolinecolor=LINE, fixedrange=True,
                                  tickvals=[-2, 0, 2], ticktext=["2", "0", "2"], range=[-3.4, 3.4]))
-    st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
 
 
 def shotmaps(zones, info):
@@ -199,7 +199,7 @@ def shotmaps(zones, info):
         fig.tight_layout(pad=0.1)
         c.markdown(f"<div class='sv-legend' style='color:{colr};font-weight:700'>{escape(info[side])}</div>",
                    unsafe_allow_html=True)
-        c.pyplot(fig, clear_figure=True, use_container_width=False)
+        c.pyplot(fig, clear_figure=True, width="content")
     st.markdown("<div class='sv-legend'>Made / attempted field goals per zone. Brighter = better than the league "
                 "average in that zone.</div>", unsafe_allow_html=True)
 
@@ -285,7 +285,7 @@ def shot_detail(shot_id, game_id=None, number=None, key=""):
     table = pd.DataFrame({"Option": opts.option, "Player": opts.player.fillna(""), "#": jersey,
                           "Expected points": opts.xpts, "Make prob.": opts.xfg, "Turnover risk": opts.p_perte,
                           "To the rim (m)": opts.distance * FT, "Closest defender (m)": opts.d1 * FT})
-    st.dataframe(table, hide_index=True, use_container_width=True,
+    st.dataframe(table, hide_index=True, width="stretch",
                  column_config={"Option": st.column_config.TextColumn(pinned=True),
                                 "#": st.column_config.TextColumn(width="small"),
                                 "Expected points": st.column_config.NumberColumn(format="%.2f"),
@@ -356,7 +356,7 @@ with tab_plays:
         view = view[view["Key action"] != ""]
     if text:
         view = view[view[COLS].astype(str).apply(lambda col: col.str.contains(text, case=False)).any(axis=1)]
-    sel = st.dataframe(view[COLS], hide_index=True, use_container_width=True, height=360,
+    sel = st.dataframe(view[COLS], hide_index=True, width="stretch", height=360,
                        on_select="rerun", selection_mode="single-row", key=f"idx_{game_id}",
                        column_config={"#": st.column_config.NumberColumn(width="small", pinned=True),
                                       "Key action": st.column_config.TextColumn(pinned=True),
@@ -400,7 +400,7 @@ with tab_shots:
     show = d.reset_index().rename(columns={"index": "shotId"}).sort_values("gap")
     cols = {"Player": "Player", "#": "#", "Team": "Team", "complexShotType": "Shot type", "xpts_taken": "Shot taken",
             "best_pass": "Best pass", "gap": "Gap", "Verdict": "Verdict", "Game": "Game"}
-    sel2 = st.dataframe(show[list(cols)].rename(columns=cols).round(2), hide_index=True, use_container_width=True,
+    sel2 = st.dataframe(show[list(cols)].rename(columns=cols).round(2), hide_index=True, width="stretch",
                         height=360, on_select="rerun", selection_mode="single-row", key="shots")
     st.caption(f"{len(show)} shots of the {k['games']} games · sorted by gap (shot taken − best pass): "
                "the most costly decisions first.")
@@ -443,7 +443,7 @@ plus its free throws.
 """)
     fig, ax = plt.subplots(figsize=(8.5, 5.2))
     plots.popovich_dantoni(ax)
-    st.pyplot(fig, clear_figure=True, use_container_width=False)
+    st.pyplot(fig, clear_figure=True, width="content")
     st.caption("Season, all ACB games: mid-range shots go in more often than threes, but they are the least "
                "profitable shot in basketball.")
     s = summary()

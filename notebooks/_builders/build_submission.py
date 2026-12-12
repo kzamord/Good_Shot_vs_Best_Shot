@@ -28,10 +28,16 @@ block is in `notebooks/` (in French).
 """)
 
 code("""
+import sys
+
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+try:
+    import shotvalue  # noqa: F401
+except ImportError:                     # kernel without `pip install .`: use the repository's src/ folder
+    sys.path.insert(0, "src")
 from shotvalue import ShotValue, download, paths, plots
 
 if not (paths.DATA_DIR / "matches").is_dir():
