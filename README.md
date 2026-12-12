@@ -79,8 +79,8 @@ that others can replace or reuse.
 ## Run it (clean environment, Python 3.12)
 
 ```bash
-git clone https://github.com/kzamord/good-shot-vs-best-shot.git
-cd good-shot-vs-best-shot
+git clone https://github.com/kzamord/Good_Shot_vs_Best_Shot.git
+cd Good_Shot_vs_Best_Shot
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS / Linux: source .venv/bin/activate
 pip install -r requirements.txt   # exact versions behind the numbers above
