@@ -7,7 +7,9 @@ On first launch the app downloads the SkillCorner open data (~400 MB) and trains
 models (about a minute); later launches start in a few seconds.
 """
 import json
+import sys
 from html import escape
+from pathlib import Path
 
 import matplotlib
 
@@ -18,6 +20,10 @@ import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
 from matplotlib import pyplot as plt  # noqa: E402
 
+try:
+    import shotvalue  # noqa: F401,E402
+except ImportError:                       # not pip-installed (e.g. Streamlit Community Cloud): use the repo's src/
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from shotvalue import gamestats as G, paths, plots  # noqa: E402
 
 st.set_page_config(page_title="Good shot vs best shot", page_icon="🏀", layout="wide")

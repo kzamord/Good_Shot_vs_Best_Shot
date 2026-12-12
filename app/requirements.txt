@@ -1,0 +1,15 @@
+# Dependencies of the web app on Streamlit Community Cloud (it reads the requirements file next to the app).
+# Same pinned versions as the root requirements.txt, plus the app libraries; the `shotvalue` package is
+# imported from ../src by the app itself.
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.8.0
+scipy==1.16.1
+matplotlib==3.10.1
+joblib==1.5.3
+pyarrow==19.0.0
+mplbasketball==1.0.1
+imageio-ffmpeg==0.6.0
+pillow==10.4.0
+streamlit==1.55.0
+plotly==6.0.0
