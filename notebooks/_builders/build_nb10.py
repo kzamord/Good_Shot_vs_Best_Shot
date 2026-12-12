@@ -85,6 +85,9 @@ def build_match(game_id, with_clips=True):
     if with_clips:
         for _, row in idx[idx["Key action"] != ""].iterrows():
             p = clip_for(row, out / "clips")
+            if p.stat().st_size < 10_000:          # no tracking for this play (gap in the data): no replay
+                p.unlink()
+                continue
             clips[row["#"]] = f"clips/{p.name}"
     report.write_html(idx, meta, out / "index_video.html", clips)
     report.write_excel(idx, meta, out / "index_video.xlsx")

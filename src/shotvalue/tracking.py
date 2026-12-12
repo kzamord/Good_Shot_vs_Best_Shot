@@ -40,7 +40,8 @@ def extract_frames(game_id, frame_ids):
                 rows.append({**base, "playerId": -1, "x": b["xyz"][0], "y": b["xyz"][1], "z": b["xyz"][2],
                              "speed": b["speed"], "isDetected": bool(b["isDetected"]),
                              "predError": b["predError"]})
-    df = pd.DataFrame(rows)
+    df = pd.DataFrame(rows, columns=None if rows else ["gameId", "frameIdx", "period", "gameClock", "shotClock", "playerId",
+                                                        "jersey", "x", "y", "z", "speed", "isDetected", "predError"])
     alias = canonical_ids()
     df["playerId"] = df.playerId.map(lambda p: alias.get(p, p))
     return df
