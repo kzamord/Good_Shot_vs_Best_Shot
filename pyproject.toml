@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shotvalue"
+version = "0.1.0"
+description = "Good shot vs best shot: the value of every option of the ball handler, from SkillCorner basketball tracking data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE.md" }
+authors = [{ name = "kzamord" }]
+keywords = ["basketball", "tracking data", "shot quality", "expected points", "SkillCorner", "sports analytics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "joblib>=1.3",
+    "pyarrow>=12,<20",          # mplbasketball pins numpy<2; pyarrow>=20 builds need numpy 2
+    "mplbasketball>=1.0",
+    "imageio-ffmpeg>=0.4",
+    "pillow>=9",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "openpyxl>=3.1", "skillcornerviz>=1.2"]
+app = ["streamlit>=1.45", "plotly>=5.20"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+shotvalue = "shotvalue.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

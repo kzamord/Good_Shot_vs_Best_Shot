@@ -1,0 +1,39 @@
+# SkillCorner data: never committed (download with `shotvalue download`)
+opendata-basketball/
+data/
+
+# rebuilt by `shotvalue build` and the notebooks
+cache/
+models/
+figures/replays/
+matchs/
+etiquetage/**/clips/
+
+# personal working files
+Suivi_projet_Analytics_Cup.xlsx
+eda/
+*-Asus.*
+~$*
+
+# Python
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+build/
+dist/
+.pytest_cache/
+
+# guides Word en français (apprentissage personnel)
+guides_notebooks/
+
+# script et rushes de la vidéo (travail personnel)
+video/
+
+# lanceurs / brouillons personnels de l'appli, logs
+app/*.ipynb
+archived_logs/
+latest_logs/
+.streamlit/secrets.toml
+notebooks/_builders/build_suivi_xlsx.py
+notebooks/_builders/export_suivi_tables.py

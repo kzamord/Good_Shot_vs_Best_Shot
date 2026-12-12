@@ -1,0 +1,11 @@
+[theme]
+# dark "score app" theme (home team green, away team violet)
+base = "dark"
+primaryColor = "#8c8cf7"
+backgroundColor = "#111318"
+secondaryBackgroundColor = "#1b1e24"
+textColor = "#e6e8eb"
+baseRadius = "0.75rem"
+
+[browser]
+gatherUsageStats = false
