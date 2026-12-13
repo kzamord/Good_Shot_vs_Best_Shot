@@ -19,8 +19,9 @@ and a live replay that shows the value of each option updating frame by frame.
 *Figure 1. Two definitions of a good shot. Across the whole ACB season, the mid-range goes in more often than
 the corner three (41% vs 38%), but it is worth far less (0.81 vs 1.13 points per shot).*
 
-Gregg Popovich's school prefers the highest-percentage shot; Mike D'Antoni's prefers the most profitable one.
-Both judge the shot in isolation. Possession by possession, the two schools pick the same option 61% of the
+Basketball has always chased what Gregg Popovich calls the best possible shot. For years it meant the
+highest-percentage shot; Mike D'Antoni made it the most profitable one, "a subtle nuance, but a fundamental one"
+([Le Crossover](https://www.youtube.com/watch?v=weFKTJHCC04&t=2674s), 44:34). Both judge the shot in isolation. Possession by possession, the two schools pick the same option 61% of the
 time, but the real waste is elsewhere: shots taken while a teammate's option was better *on both criteria*.
 A good shot can still be the wrong decision.
 
