@@ -4,10 +4,9 @@
 
 **Video:** *(YouTube link)* · **Live app:** [good-shot-vs-best-shot.streamlit.app](https://good-shot-vs-best-shot.streamlit.app/) (or [run it locally](#run-it-clean-environment-python-312)) · **Licence:** MIT
 
-## What
+## What makes one shot better than another?
 
-**What makes one shot better than another?** The shooter's position, the defenders, the time left
-to shoot, or something else?
+The shooter's position, the defenders, the time left to shoot, or something else?
 
 Shot-quality models answer *"how good was this shot?"*. Coaches and analysts often ask a different question:
 *"was shooting the right decision?"*. This project values **every option the ball handler had at the shot**
