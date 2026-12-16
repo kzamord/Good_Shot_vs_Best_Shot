@@ -11,3 +11,4 @@ pyarrow==19.0.0
 mplbasketball==1.0.1
 imageio-ffmpeg==0.6.0
 pillow==10.4.0
+statsmodels==0.14.5

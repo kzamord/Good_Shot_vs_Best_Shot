@@ -54,12 +54,14 @@ the bar chart is the ball handler's option set. He scored anyway: an outcome is 
 
 - **32% of shots** had a clearly better pass and **5%** were taken too early. Floaters (62%) and pull-ups (40%)
   are the most questionable; catch-and-shoots (16%) and dunks (12%) the least.
-- **Validation.** Flagged shots actually scored **0.61 points** on average, against **1.12** for the others.
-- **Robustness.** With turnover risk tripled the share drops to 24% (19% at ×5); restricted to shots where
-  all 10 players are detected it is 30%.
-- **Coach tool.** For any game, every chance is numbered with quarter, clock, broadcast time, offensive
-  build-up (pick, handoff, off-ball screen…), defensive coverage, outcome and verdict, with ★ on key
-  actions and a replay for each (216 chances and 79 key actions in Manresa–Granada).
+- **What makes a shot better.** Space first: open shots (nobody within 1.8 m) are worth 1.25 pt vs 0.96;
+  shots in the last 4 s of the clock only 0.92 ([notebook 12](notebooks/12_shot_quality_drivers.ipynb)).
+- **Validation.** Flagged shots actually scored **0.61 points** against **1.12** for the others.
+- **Robustness.** With turnover risk tripled the share drops to 24% (19% at ×5); with all 10 players
+  detected it is 30%.
+- **Coach tool.** For any game, every chance is numbered with clock, offensive build-up (pick, handoff…),
+  defensive coverage, outcome and verdict, with ★ on key actions and a replay for each (216 chances and 79
+  key actions in Manresa–Granada).
 
 ## Limits
 
