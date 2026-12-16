@@ -2,7 +2,7 @@
 
 *Analytics Cup 2.0, basketball track (Shot Quality). SkillCorner Liga ACB 2025-26 open data only.*
 
-**Video:** *(YouTube link)* · **Coach app:** runs locally, see [Run it](#run-it-clean-environment-python-312) · **Licence:** MIT
+**Video:** *(YouTube link)* · **Live app:** [good-shot-vs-best-shot.streamlit.app](https://good-shot-vs-best-shot.streamlit.app/) (or run it locally, see [Run it](#run-it-clean-environment-python-312)) · **Licence:** MIT
 
 ## What
 
