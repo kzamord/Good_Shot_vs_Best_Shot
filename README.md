@@ -13,7 +13,7 @@ Shot-quality models answer *"how good was this shot?"*. Coaches and analysts oft
 (shoot, keep the ball, or pass to one of the four teammates) on the same scale, expected points, and compares the shot taken with the best alternative. It ships as a Python package (`shotvalue`), a coach app and
 a live replay showing each option's value frame by frame.
 
-## Why: how I got the idea
+## How I got the idea
 
 I was listening to a podcast about Steph Curry ([Le Crossover](https://www.youtube.com/watch?v=weFKTJHCC04&t=2674s),
 44:34) where they discussed two visions of the best shot:
