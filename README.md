@@ -2,7 +2,7 @@
 
 *Analytics Cup 2.0, basketball track (Shot Quality). SkillCorner Liga ACB 2025-26 open data only.*
 
-**Video:** *(YouTube link)* · **Live app:** [good-shot-vs-best-shot.streamlit.app](https://good-shot-vs-best-shot.streamlit.app/) (or [run it locally](#run-it-clean-environment-python-312)) · **Licence:** MIT
+**Video:** [youtu.be/rR2nRrevd-I](https://youtu.be/rR2nRrevd-I) · **Live app:** [good-shot-vs-best-shot.streamlit.app](https://good-shot-vs-best-shot.streamlit.app/) (or [run it locally](#run-it-clean-environment-python-312)) · **Licence:** MIT
 
 ## What makes one shot better than another?
 
